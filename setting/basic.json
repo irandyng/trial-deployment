@@ -1,0 +1,71 @@
+{"checkpoint_types":	{
+    "gscp":"ground settlement checkpoint",
+    "bscp":"building settlement checkpoint",
+    "uscp":"utility settlement checkpoint",
+    "gwcp":"groundwater level checkpoint",
+    "tmcp":"tilting monitoring checkpoint",
+    "cwcp":"crack-width monitoring checkpoint",
+    "vmcp":"vibration monitoring checkpoint"
+			},
+"units":{
+    "gscp":{"reading":"mPD","change":"m","3A":"m"},
+    "bscp":{"reading":"mPD","change":"m","3A":"m"},
+    "uscp":{"reading":"mPD","change":"m","3A":"m"},
+    "gwcp":{"reading":"mPD","change":"m","3A":"m"},
+    "tmcp":{"reading":"rad","change":"rad","3A":"rad"},
+    "cwcp":{"reading":"m","change":"m","3A":"m"},
+    "vmcp":{"reading":"m/s","change":"m/s","3A":"m/s"}
+		},
+"sign_notation":{
+    "gscp": {
+		"Alert/Alarm/Action Values":"+ve = 3A limits of checkpoint subsidence/heaving (m)",
+		"Initial Value" : "initial checkpoint elevation (mPD)",
+		"Pre-exist Δ" : "+ve/-ve = pre-exist checkpoint subsidence/heaving (m)",
+		"readings" : "measured checkpoint elevation (mPD) [not shown]",
+		"Δ (m)":"+ve/-ve = measured checkpoint subsidence/heaving (m)"
+	     	},
+    "bscp":{	
+		"Alert/Alarm/Action Values":"+ve/-ve = 3A limits of checkpoint downward/upward movement (m)",
+		"Initial Value" : "initial checkpoint elevation (mPD)",
+		"Pre-exist Δ" : "+ve/-ve = pre-exist checkpoint downward/upward movement (m)",
+		"readings" : "measured checkpoint elevation (mPD) [not shown]",
+		"Δ (m)":"+ve/-ve = measured checkpoint downward/upward movement (m)"
+		},
+    "uscp":{	
+		"Alert/Alarm/Action Values":"+ve/-ve = 3A limits of checkpoint downward/upward movement (m)",
+		"Initial Value" : "initial checkpoint elevation (mPD)",
+		"Pre-exist Δ" : "+ve/-ve = pre-exist checkpoint downward/upward movement (m)",
+		"readings" : "measured checkpoint elevation (mPD) [not shown]",
+		"Δ (m)":"+ve/-ve = measured checkpoint downward/upward movement (m)"
+		},
+    "gwcp":{	
+		"Alert/Alarm/Action Values":"+ve/-ve = 3A limits of groundwatedr level drop/rise (m)",
+		"Initial Value" : "initial grounwater level (mPD)",
+		"Pre-exist Δ" : "+ve/-ve = pre-exist groundwater level drop/rise (m)",
+		"readings" : "measured groundwater level (mPD) [not shown]",
+		"Δ (m)":"+ve/-ve = measured groundwater level drop/rise (m)"
+		},
+    "tmcp":{
+		"Alert/Alarm/Action Values":"3A limits of absolute tilted angle (radian)",
+		"Initial Value" : "+ve/-ve = initial checkpoint cw/ccw tilted angle (radian)",
+		"Pre-exist Δ" : "+ve/-ve = pre-exist checkpoint cw/ccw tilted angle (radian)",
+		"readings" : "+ve/-ve = measured checkpoint cw/ccw tilted angle (radian) [not shown]",
+		"Δ (rad)":"+ve/-ve = measured change of checkpoint cw/ccw tilted angle (radian)"
+		},
+    "cwcp":{	
+		"Alert/Alarm/Action Values":"+ve/-ve = 3A limits of increase of gap/crack width (m)",
+		"Initial Value" : "initial gap/crack width (m)",
+		"Pre-exist Δ" : "+ve/-ve = pre-exist increase/decrease of gap/crack width (m)",
+		"readings" : "measured gap/crack width (m) [not shown]",
+		"Δ (m)":"+ve/-ve = measured increase/decrease of gap/crack width (m)"
+		},
+    "vmcp":{	
+		"Alert/Alarm/Action Values":"+ve/-ve = 3A limits of particle speed (m/s)",
+		"Initial Value" : "not applicable, set to zero (m/s)",
+		"Pre-exist Δ" : "not applicable, set to zero (m/s)",
+		"readings" : "measured particle speed at checkpoint (m/s) [not shown]",
+		"Δ (m)":"+ve/-ve = measured particle speed at checkpoint (m/s)"
+		}
+
+	}
+}
